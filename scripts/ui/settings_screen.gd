@@ -12,8 +12,14 @@ func _ready() -> void:
 
 func _build() -> void:
 	var s: Dictionary = Game.profile["settings"]
-	var v := content_box()
-	v.add_theme_constant_override("separation", 14)
+	var sc := ScrollContainer.new()
+	sc.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	body.add_child(sc)
+	var v := VBoxContainer.new()
+	v.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	v.add_theme_constant_override("separation", 12)
+	sc.add_child(v)
 	v.add_child(_choice_row("language", ["km", "en"], ["ខ្មែរ", "English"], str(s["lang"]), "lang"))
 	v.add_child(_choice_row("graphics", ["low", "medium", "high"], [Loc.t("low"), Loc.t("medium"), Loc.t("high")], str(s["graphics"]), "graphics"))
 	v.add_child(_toggle_row("shadows", "shadows"))
