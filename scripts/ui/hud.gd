@@ -183,8 +183,6 @@ func _layout() -> void:
 	_boss_box.position = Vector2(s.x * 0.5 - 320.0, 56.0)
 	_boss_name.size = Vector2(640, 34)
 	_boss_bar.size = Vector2(640, 26)
-	if _panel != null and is_instance_valid(_panel):
-		_panel.size = s
 
 
 # ------------------------------------------------------------------ updates
@@ -345,7 +343,6 @@ func _open_panel(title: String, color: Color, pausing: bool = true) -> VBoxConta
 		get_tree().paused = true
 	_panel = Control.new()
 	_panel.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	_panel.size = get_viewport().get_visible_rect().size
 	root.add_child(_panel)
 	var dim := ColorRect.new()
 	dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -366,46 +363,3 @@ func _open_panel(title: String, color: Color, pausing: bool = true) -> VBoxConta
 
 
 func _close_panel(resume: bool = true) -> void:
-	if _panel != null and is_instance_valid(_panel):
-		_panel.queue_free()
-	_panel = null
-	modal_open = false
-	if resume:
-		get_tree().paused = false
-
-
-func show_pause() -> void:
-	if modal_open:
-		return
-	var v := _open_panel(Loc.t("pause"), UI.C_BLUE)
-	_panel.set_meta("pause", true)
-	v.add_child(UI.primary_button(Loc.t("resume"), func(): _close_panel(), 30, Vector2(0, 80)))
-	v.add_child(UI.button(Loc.t("retry"), func(): retry_requested.emit(), 28, Vector2(0, 74)))
-	v.add_child(UI.button(Loc.t("quit_level"), func(): quit_requested.emit(), 28, Vector2(0, 74)))
-	var sound := HBoxContainer.new()
-	v.add_child(sound)
-
-
-func show_victory(summary: Dictionary) -> void:
-	var v := _open_panel(Loc.t("victory"), UI.C_GOLD)
-	v.add_child(UI.label(Loc.t("rewards"), 28, UI.C_MUTED, HORIZONTAL_ALIGNMENT_CENTER))
-	v.add_child(UI.label("🪙 +%d    💎 +%d    ✨ EXP +%d" % [summary["coins"], summary["diamonds"], summary["exp"]], 30, UI.C_TEXT, HORIZONTAL_ALIGNMENT_CENTER))
-	for id in summary["items"].keys():
-		v.add_child(UI.label("🎁 %s × %d" % [Loc.t(DB.items[id]["name_key"]), summary["items"][id]], 26, UI.rarity_color(int(DB.items[id]["rarity"])), HORIZONTAL_ALIGNMENT_CENTER))
-	if int(summary["levels_gained"]) > 0:
-		v.add_child(UI.label(Loc.t("level_up") + "  Lv.%d" % int(summary["new_level"]), 32, UI.C_GOOD, HORIZONTAL_ALIGNMENT_CENTER))
-	if summary["has_next"]:
-		v.add_child(UI.primary_button(Loc.t("next_level"), func(): next_requested.emit(), 30, Vector2(0, 84)))
-	v.add_child(UI.button(Loc.t("replay"), func(): retry_requested.emit(), 28, Vector2(0, 74)))
-	v.add_child(UI.button(Loc.t("to_levels"), func(): quit_requested.emit(), 28, Vector2(0, 74)))
-
-
-func show_defeat(can_revive: bool) -> void:
-	var v := _open_panel(Loc.t("defeat"), UI.C_BAD)
-	v.add_child(UI.label(Loc.t("defeat_hint"), 24, UI.C_MUTED, HORIZONTAL_ALIGNMENT_CENTER))
-	if can_revive:
-		v.add_child(UI.primary_button(Loc.t("revive"), func():
-			_close_panel()
-			revive_requested.emit(), 30, Vector2(0, 84)))
-	v.add_child(UI.button(Loc.t("retry"), func(): retry_requested.emit(), 28, Vector2(0, 74)))
-	v.add_child(UI.button(Loc.t("to_levels"), func(): quit_requested.emit(), 28, Vector2(0, 74)))
