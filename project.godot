@@ -1,0 +1,45 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+
+config_version=5
+
+[application]
+
+config/name="Kairozen Adventure"
+config/name_localized={
+"km": "ដំណើរផ្សងព្រេង Kairozen"
+}
+config/description="Offline 3D anime fantasy action RPG."
+run/main_scene="res://scenes/main/Boot.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+config/icon="res://icon.svg"
+
+[autoload]
+
+DB="*res://scripts/core/db.gd"
+Save="*res://scripts/save/save_manager.gd"
+Loc="*res://scripts/localization/loc.gd"
+Game="*res://scripts/core/game.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=1
+anti_aliasing/quality/msaa_3d=0
+environment/defaults/default_clear_color=Color(0.07, 0.05, 0.16, 1)

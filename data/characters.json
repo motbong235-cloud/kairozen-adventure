@@ -1,0 +1,66 @@
+{
+  "male": {
+    "name_key": "char_male",
+    "desc_key": "char_male_desc",
+    "weapon": "iron_sword",
+    "armor": "cloth_armor",
+    "base": {
+      "hp": 130,
+      "mp": 60,
+      "atk": 15,
+      "def": 9,
+      "speed": 6.0
+    },
+    "per_level": {
+      "hp": 15,
+      "mp": 5,
+      "atk": 2.4,
+      "def": 1.8
+    },
+    "skills": [
+      "arc_wave",
+      "guardian_burst"
+    ],
+    "crit": 0.08,
+    "style": {
+      "primary": "#3b6dff",
+      "accent": "#8a5cff",
+      "hair": "#1b1f3a",
+      "skin": "#f5d2b8",
+      "blade": "#7fb2ff",
+      "hair_style": "short"
+    }
+  },
+  "female": {
+    "name_key": "char_female",
+    "desc_key": "char_female_desc",
+    "weapon": "apprentice_blade",
+    "armor": "cloth_armor",
+    "base": {
+      "hp": 100,
+      "mp": 90,
+      "atk": 13,
+      "def": 6,
+      "speed": 7.0
+    },
+    "per_level": {
+      "hp": 11,
+      "mp": 8,
+      "atk": 2.6,
+      "def": 1.2
+    },
+    "skills": [
+      "mana_bolt",
+      "starfall"
+    ],
+    "crit": 0.14,
+    "style": {
+      "primary": "#9b5cff",
+      "accent": "#5ee0ff",
+      "hair": "#d8e6ff",
+      "skin": "#f8dcc8",
+      "blade": "#c58bff",
+      "hair_style": "ponytail"
+    }
+  }
+}

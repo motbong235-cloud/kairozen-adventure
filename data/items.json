@@ -1,0 +1,129 @@
+{
+  "iron_sword": {
+    "type": "weapon",
+    "name_key": "item_iron_sword",
+    "desc_key": "item_iron_sword_d",
+    "atk": 4,
+    "price": 0,
+    "currency": "coins",
+    "rarity": 1,
+    "color": "#b9c4d8"
+  },
+  "apprentice_blade": {
+    "type": "weapon",
+    "name_key": "item_apprentice_blade",
+    "desc_key": "item_apprentice_blade_d",
+    "atk": 4,
+    "mp": 10,
+    "price": 0,
+    "currency": "coins",
+    "rarity": 1,
+    "color": "#c58bff"
+  },
+  "silver_sword": {
+    "type": "weapon",
+    "name_key": "item_silver_sword",
+    "desc_key": "item_silver_sword_d",
+    "atk": 8,
+    "price": 300,
+    "currency": "coins",
+    "rarity": 2,
+    "color": "#e6f0ff"
+  },
+  "moon_blade": {
+    "type": "weapon",
+    "name_key": "item_moon_blade",
+    "desc_key": "item_moon_blade_d",
+    "atk": 14,
+    "price": 900,
+    "currency": "coins",
+    "rarity": 3,
+    "color": "#7fb2ff"
+  },
+  "arcane_edge": {
+    "type": "weapon",
+    "name_key": "item_arcane_edge",
+    "desc_key": "item_arcane_edge_d",
+    "atk": 24,
+    "mp": 20,
+    "price": 35,
+    "currency": "diamonds",
+    "rarity": 4,
+    "color": "#d27bff"
+  },
+  "cloth_armor": {
+    "type": "armor",
+    "name_key": "item_cloth_armor",
+    "desc_key": "item_cloth_armor_d",
+    "def": 3,
+    "hp": 10,
+    "price": 0,
+    "currency": "coins",
+    "rarity": 1,
+    "color": "#7a86c8"
+  },
+  "leather_armor": {
+    "type": "armor",
+    "name_key": "item_leather_armor",
+    "desc_key": "item_leather_armor_d",
+    "def": 7,
+    "hp": 25,
+    "price": 250,
+    "currency": "coins",
+    "rarity": 2,
+    "color": "#a3764a"
+  },
+  "mystic_robe": {
+    "type": "armor",
+    "name_key": "item_mystic_robe",
+    "desc_key": "item_mystic_robe_d",
+    "def": 11,
+    "hp": 30,
+    "mp": 25,
+    "price": 800,
+    "currency": "coins",
+    "rarity": 3,
+    "color": "#6a7bff"
+  },
+  "dragon_plate": {
+    "type": "armor",
+    "name_key": "item_dragon_plate",
+    "desc_key": "item_dragon_plate_d",
+    "def": 20,
+    "hp": 70,
+    "price": 30,
+    "currency": "diamonds",
+    "rarity": 4,
+    "color": "#ff7a5e"
+  },
+  "hp_potion": {
+    "type": "potion",
+    "name_key": "item_hp_potion",
+    "desc_key": "item_hp_potion_d",
+    "heal_hp": 90,
+    "price": 50,
+    "currency": "coins",
+    "rarity": 1,
+    "color": "#ff5f7a"
+  },
+  "mp_potion": {
+    "type": "potion",
+    "name_key": "item_mp_potion",
+    "desc_key": "item_mp_potion_d",
+    "heal_mp": 50,
+    "price": 40,
+    "currency": "coins",
+    "rarity": 1,
+    "color": "#4da6ff"
+  },
+  "hp_potion_l": {
+    "type": "potion",
+    "name_key": "item_hp_potion_l",
+    "desc_key": "item_hp_potion_l_d",
+    "heal_hp": 220,
+    "price": 3,
+    "currency": "diamonds",
+    "rarity": 3,
+    "color": "#ff2f5a"
+  }
+}

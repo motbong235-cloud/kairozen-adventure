@@ -1,0 +1,425 @@
+[
+ {
+  "id": 1,
+  "name_key": "world_1",
+  "theme": "forest",
+  "playable": true,
+  "levels": [
+   {
+    "id": 1,
+    "index": 1,
+    "playable": true,
+    "theme": "forest",
+    "recommended": 1,
+    "name_key": "lvl_1_1",
+    "objective_key": "obj_clear_boss",
+    "waves": [
+     [
+      {
+       "enemy": "forest_sprite",
+       "count": 4
+      }
+     ],
+     [
+      {
+       "enemy": "forest_sprite",
+       "count": 3
+      },
+      {
+       "enemy": "thorn_wolf",
+       "count": 2
+      }
+     ],
+     [
+      {
+       "enemy": "thorn_wolf",
+       "count": 2
+      },
+      {
+       "enemy": "moss_archer",
+       "count": 2
+      }
+     ]
+    ],
+    "boss": "elder_treant",
+    "boss_scale": 1.0,
+    "rewards": {
+     "coins": 120,
+     "exp": 80,
+     "diamonds": 3,
+     "items": {
+      "hp_potion": 2
+     }
+    }
+   },
+   {
+    "id": 2,
+    "index": 2,
+    "playable": true,
+    "theme": "forest",
+    "recommended": 2,
+    "name_key": "lvl_1_2",
+    "objective_key": "obj_clear",
+    "waves": [
+     [
+      {
+       "enemy": "forest_sprite",
+       "count": 5
+      }
+     ],
+     [
+      {
+       "enemy": "thorn_wolf",
+       "count": 3
+      },
+      {
+       "enemy": "moss_archer",
+       "count": 2
+      }
+     ],
+     [
+      {
+       "enemy": "forest_sprite",
+       "count": 4
+      },
+      {
+       "enemy": "thorn_wolf",
+       "count": 3
+      }
+     ]
+    ],
+    "boss": null,
+    "boss_scale": 1.0,
+    "rewards": {
+     "coins": 150,
+     "exp": 110,
+     "diamonds": 2,
+     "items": {
+      "mp_potion": 2
+     }
+    }
+   },
+   {
+    "id": 3,
+    "index": 3,
+    "playable": true,
+    "theme": "forest",
+    "recommended": 3,
+    "name_key": "lvl_1_3",
+    "objective_key": "obj_clear",
+    "waves": [
+     [
+      {
+       "enemy": "thorn_wolf",
+       "count": 4
+      }
+     ],
+     [
+      {
+       "enemy": "moss_archer",
+       "count": 4
+      },
+      {
+       "enemy": "forest_sprite",
+       "count": 3
+      }
+     ],
+     [
+      {
+       "enemy": "thorn_wolf",
+       "count": 4
+      },
+      {
+       "enemy": "moss_archer",
+       "count": 3
+      }
+     ]
+    ],
+    "boss": null,
+    "boss_scale": 1.0,
+    "rewards": {
+     "coins": 180,
+     "exp": 140,
+     "diamonds": 2,
+     "items": {
+      "hp_potion": 3
+     }
+    }
+   },
+   {
+    "id": 4,
+    "index": 4,
+    "playable": true,
+    "theme": "forest",
+    "recommended": 4,
+    "name_key": "lvl_1_4",
+    "objective_key": "obj_clear",
+    "waves": [
+     [
+      {
+       "enemy": "forest_sprite",
+       "count": 6
+      },
+      {
+       "enemy": "moss_archer",
+       "count": 2
+      }
+     ],
+     [
+      {
+       "enemy": "thorn_wolf",
+       "count": 5
+      },
+      {
+       "enemy": "moss_archer",
+       "count": 3
+      }
+     ],
+     [
+      {
+       "enemy": "forest_sprite",
+       "count": 5
+      },
+      {
+       "enemy": "thorn_wolf",
+       "count": 4
+      },
+      {
+       "enemy": "moss_archer",
+       "count": 3
+      }
+     ]
+    ],
+    "boss": null,
+    "boss_scale": 1.0,
+    "rewards": {
+     "coins": 220,
+     "exp": 180,
+     "diamonds": 3,
+     "items": {
+      "mp_potion": 3
+     }
+    }
+   },
+   {
+    "id": 5,
+    "index": 5,
+    "playable": true,
+    "theme": "forest",
+    "recommended": 5,
+    "name_key": "lvl_1_5",
+    "objective_key": "obj_clear_boss",
+    "waves": [
+     [
+      {
+       "enemy": "thorn_wolf",
+       "count": 4
+      },
+      {
+       "enemy": "moss_archer",
+       "count": 3
+      }
+     ],
+     [
+      {
+       "enemy": "forest_sprite",
+       "count": 6
+      },
+      {
+       "enemy": "thorn_wolf",
+       "count": 4
+      }
+     ]
+    ],
+    "boss": "elder_treant",
+    "boss_scale": 1.6,
+    "rewards": {
+     "coins": 400,
+     "exp": 300,
+     "diamonds": 8,
+     "items": {
+      "hp_potion_l": 1,
+      "silver_sword": 1
+     }
+    }
+   }
+  ],
+  "color": "#3fa56a"
+ },
+ {
+  "id": 2,
+  "name_key": "world_2",
+  "theme": "ice",
+  "playable": false,
+  "levels": [
+   {
+    "id": 6,
+    "index": 1,
+    "playable": false,
+    "theme": "ice",
+    "recommended": 6
+   },
+   {
+    "id": 7,
+    "index": 2,
+    "playable": false,
+    "theme": "ice",
+    "recommended": 7
+   },
+   {
+    "id": 8,
+    "index": 3,
+    "playable": false,
+    "theme": "ice",
+    "recommended": 8
+   },
+   {
+    "id": 9,
+    "index": 4,
+    "playable": false,
+    "theme": "ice",
+    "recommended": 9
+   },
+   {
+    "id": 10,
+    "index": 5,
+    "playable": false,
+    "theme": "ice",
+    "recommended": 10
+   }
+  ],
+  "color": "#6ac8ff"
+ },
+ {
+  "id": 3,
+  "name_key": "world_3",
+  "theme": "volcano",
+  "playable": false,
+  "levels": [
+   {
+    "id": 11,
+    "index": 1,
+    "playable": false,
+    "theme": "volcano",
+    "recommended": 11
+   },
+   {
+    "id": 12,
+    "index": 2,
+    "playable": false,
+    "theme": "volcano",
+    "recommended": 12
+   },
+   {
+    "id": 13,
+    "index": 3,
+    "playable": false,
+    "theme": "volcano",
+    "recommended": 13
+   },
+   {
+    "id": 14,
+    "index": 4,
+    "playable": false,
+    "theme": "volcano",
+    "recommended": 14
+   },
+   {
+    "id": 15,
+    "index": 5,
+    "playable": false,
+    "theme": "volcano",
+    "recommended": 15
+   }
+  ],
+  "color": "#ff7a3d"
+ },
+ {
+  "id": 4,
+  "name_key": "world_4",
+  "theme": "shadow",
+  "playable": false,
+  "levels": [
+   {
+    "id": 16,
+    "index": 1,
+    "playable": false,
+    "theme": "shadow",
+    "recommended": 16
+   },
+   {
+    "id": 17,
+    "index": 2,
+    "playable": false,
+    "theme": "shadow",
+    "recommended": 17
+   },
+   {
+    "id": 18,
+    "index": 3,
+    "playable": false,
+    "theme": "shadow",
+    "recommended": 18
+   },
+   {
+    "id": 19,
+    "index": 4,
+    "playable": false,
+    "theme": "shadow",
+    "recommended": 19
+   },
+   {
+    "id": 20,
+    "index": 5,
+    "playable": false,
+    "theme": "shadow",
+    "recommended": 20
+   }
+  ],
+  "color": "#8a4cff"
+ },
+ {
+  "id": 5,
+  "name_key": "world_5",
+  "theme": "celestial",
+  "playable": false,
+  "levels": [
+   {
+    "id": 21,
+    "index": 1,
+    "playable": false,
+    "theme": "celestial",
+    "recommended": 21
+   },
+   {
+    "id": 22,
+    "index": 2,
+    "playable": false,
+    "theme": "celestial",
+    "recommended": 22
+   },
+   {
+    "id": 23,
+    "index": 3,
+    "playable": false,
+    "theme": "celestial",
+    "recommended": 23
+   },
+   {
+    "id": 24,
+    "index": 4,
+    "playable": false,
+    "theme": "celestial",
+    "recommended": 24
+   },
+   {
+    "id": 25,
+    "index": 5,
+    "playable": false,
+    "theme": "celestial",
+    "recommended": 25
+   }
+  ],
+  "color": "#ffd24d"
+ }
+]

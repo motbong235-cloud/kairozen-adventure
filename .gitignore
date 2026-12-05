@@ -1,0 +1,10 @@
+.godot/
+.import/
+*.translation
+export_presets.cfg
+*.apk
+*.aab
+*.idsig
+.mono/
+data_*/
+build/

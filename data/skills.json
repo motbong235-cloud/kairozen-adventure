@@ -1,0 +1,56 @@
+{
+  "arc_wave": {
+    "name_key": "skill_arc_wave",
+    "desc_key": "skill_arc_wave_d",
+    "kind": "cone",
+    "mp": 15,
+    "cooldown": 4.0,
+    "power": 2.2,
+    "range": 5.5,
+    "angle": 130,
+    "unlock": 1,
+    "color": "#6aa0ff",
+    "upgrade_cost": 120
+  },
+  "guardian_burst": {
+    "name_key": "skill_guardian_burst",
+    "desc_key": "skill_guardian_burst_d",
+    "kind": "nova",
+    "mp": 25,
+    "cooldown": 10.0,
+    "power": 1.7,
+    "range": 4.8,
+    "unlock": 3,
+    "color": "#9b7bff",
+    "buff_def": 0.5,
+    "buff_time": 6.0,
+    "upgrade_cost": 180
+  },
+  "mana_bolt": {
+    "name_key": "skill_mana_bolt",
+    "desc_key": "skill_mana_bolt_d",
+    "kind": "bolt",
+    "mp": 12,
+    "cooldown": 3.0,
+    "power": 2.1,
+    "range": 22.0,
+    "splash": 1.8,
+    "unlock": 1,
+    "color": "#c58bff",
+    "upgrade_cost": 120
+  },
+  "starfall": {
+    "name_key": "skill_starfall",
+    "desc_key": "skill_starfall_d",
+    "kind": "starfall",
+    "mp": 35,
+    "cooldown": 12.0,
+    "power": 1.5,
+    "range": 12.0,
+    "splash": 2.6,
+    "strikes": 5,
+    "unlock": 3,
+    "color": "#5ee0ff",
+    "upgrade_cost": 180
+  }
+}
