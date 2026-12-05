@@ -1,0 +1,31 @@
+name: Build Android APK (debug)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    container: barichello/godot-ci:4.3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup templates + debug keystore
+        run: |
+          mkdir -p ~/.local/share/godot/export_templates ~/.config/godot build
+          mv /root/.local/share/godot/export_templates/4.3.stable ~/.local/share/godot/export_templates/ 2>/dev/null || true
+          keytool -keyalg RSA -genkeypair -alias androiddebugkey -keypass android -keystore debug.keystore -storepass android -dname "CN=Android Debug,O=Android,C=US" -validity 9999 -deststoretype pkcs12
+          godot --headless --quit-after 2 -e >/dev/null 2>&1 || true
+          SETTINGS=$(ls ~/.config/godot/editor_settings-4*.tres | head -1)
+          echo "export/android/android_sdk_path = \"${ANDROID_HOME:-/usr/lib/android-sdk}\"" >> "$SETTINGS"
+          echo "export/android/debug_keystore = \"$PWD/debug.keystore\"" >> "$SETTINGS"
+          echo "export/android/debug_keystore_user = \"androiddebugkey\"" >> "$SETTINGS"
+          echo "export/android/debug_keystore_pass = \"android\"" >> "$SETTINGS"
+      - name: Import + validate project
+        run: godot --headless --import 2>&1 | tee build/import.log
+      - name: Export APK
+        run: godot --headless --export-debug "Android" build/kairozen-adventure.apk 2>&1 | tee build/export.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kairozen-adventure-apk
+          path: build/
