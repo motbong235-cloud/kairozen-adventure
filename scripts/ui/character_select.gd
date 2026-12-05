@@ -19,12 +19,13 @@ func _ready() -> void:
 
 func _build() -> void:
 	var cols := HBoxContainer.new()
-	cols.set_anchors_preset(Control.PRESET_FULL_RECT)
+	cols.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	cols.add_theme_constant_override("separation", 24)
 	body.add_child(cols)
 	# preview
 	var svc := SubViewportContainer.new()
 	svc.stretch = true
+	svc.custom_minimum_size = Vector2(380, 300)
 	svc.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	svc.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	svc.size_flags_stretch_ratio = 1.1
@@ -68,12 +69,14 @@ func _build() -> void:
 	_info = VBoxContainer.new()
 	_info.add_theme_constant_override("separation", 8)
 	_info.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	right.add_child(UI.panel())
-	var pnl: PanelContainer = right.get_child(right.get_child_count() - 1)
-	pnl.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	pnl.add_child(_info)
+	var scroll := ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	right.add_child(scroll)
+	_info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	scroll.add_child(_info)
 	_fill_info()
-	right.add_child(UI.primary_button(Loc.t("confirm"), _confirm, 32, Vector2(0, 90)))
+	right.add_child(UI.primary_button(Loc.t("confirm"), _confirm, 32, Vector2(0, 80)))
 
 
 func _fill_info() -> void:

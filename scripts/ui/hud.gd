@@ -50,11 +50,11 @@ func setup(p: Node, camera: Node) -> void:
 	layer = 10
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	root = Control.new()
-	root.set_anchors_preset(Control.PRESET_FULL_RECT)
+	root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	root.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(root)
 	_vignette = ColorRect.new()
-	_vignette.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_vignette.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_vignette.color = Color(1, 0.1, 0.2, 0.0)
 	_vignette.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	root.add_child(_vignette)
@@ -86,7 +86,7 @@ func _build_status() -> void:
 	_exp_bar = UI.bar(Color("ffd24d"), Vector2(300, 8))
 	v.add_child(_hp_bar)
 	_hp_text = UI.label("", 16, Color.WHITE, HORIZONTAL_ALIGNMENT_CENTER)
-	_hp_text.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_hp_text.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_hp_bar.add_child(_hp_text)
 	v.add_child(_mp_bar)
 	v.add_child(_exp_bar)
@@ -120,7 +120,7 @@ func _build_buttons() -> void:
 	_buttons["mp"].pressed.connect(func(): player.use_potion("mp"))
 	_buttons["pause"].pressed.connect(show_pause)
 	_joy_view = Control.new()
-	_joy_view.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_joy_view.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_joy_view.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_joy_view.draw.connect(_draw_joystick)
 	root.add_child(_joy_view)
@@ -344,15 +344,15 @@ func _open_panel(title: String, color: Color, pausing: bool = true) -> VBoxConta
 	if pausing:
 		get_tree().paused = true
 	_panel = Control.new()
-	_panel.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_panel.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_panel.size = get_viewport().get_visible_rect().size
 	root.add_child(_panel)
 	var dim := ColorRect.new()
-	dim.set_anchors_preset(Control.PRESET_FULL_RECT)
+	dim.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	dim.color = Color(0.02, 0.01, 0.08, 0.72)
 	_panel.add_child(dim)
 	var center := CenterContainer.new()
-	center.set_anchors_preset(Control.PRESET_FULL_RECT)
+	center.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_panel.add_child(center)
 	var pc := PanelContainer.new()
 	pc.add_theme_stylebox_override("panel", UI.box(UI.C_PANEL, color, 28, 3))

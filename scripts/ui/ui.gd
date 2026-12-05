@@ -71,7 +71,7 @@ static func gradient_bg(top: Color = Color("2a1a6e"), bottom: Color = Color("0a0
 	tr.texture = gt
 	tr.stretch_mode = TextureRect.STRETCH_SCALE
 	tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-	tr.set_anchors_preset(Control.PRESET_FULL_RECT)
+	tr.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	tr.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	return tr
 

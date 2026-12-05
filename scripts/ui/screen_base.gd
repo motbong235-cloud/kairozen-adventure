@@ -13,7 +13,7 @@ var _diamonds_label: Label
 
 
 func _ready() -> void:
-	set_anchors_preset(Control.PRESET_FULL_RECT)
+	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	Loc.language_changed.connect(_rebuild)
 	Game.profile_changed.connect(_refresh_currency)
 	_rebuild()
@@ -23,7 +23,7 @@ func _rebuild() -> void:
 	UI.clear(self)
 	add_child(UI.gradient_bg())
 	var margin := MarginContainer.new()
-	margin.set_anchors_preset(Control.PRESET_FULL_RECT)
+	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	for side in ["left", "right", "top", "bottom"]:
 		margin.add_theme_constant_override("margin_" + side, 28)
 	add_child(margin)
@@ -72,6 +72,6 @@ func _build() -> void:
 ## Full-rect container inside `body` for convenience.
 func content_box(vertical: bool = true) -> BoxContainer:
 	var b: BoxContainer = VBoxContainer.new() if vertical else HBoxContainer.new()
-	b.set_anchors_preset(Control.PRESET_FULL_RECT)
+	b.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	body.add_child(b)
 	return b

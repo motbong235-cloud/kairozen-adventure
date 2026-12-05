@@ -10,7 +10,7 @@ func _ready() -> void:
 
 func _build() -> void:
 	var sc := ScrollContainer.new()
-	sc.set_anchors_preset(Control.PRESET_FULL_RECT)
+	sc.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	sc.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	body.add_child(sc)
 	var row := HBoxContainer.new()
@@ -34,7 +34,7 @@ func _card(w: Dictionary) -> Control:
 	banner.custom_minimum_size = Vector2(0, 170)
 	v.add_child(banner)
 	var n := UI.label(str(w["id"]), 90, Color(1, 1, 1, 0.9), HORIZONTAL_ALIGNMENT_CENTER)
-	n.set_anchors_preset(Control.PRESET_FULL_RECT)
+	n.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	banner.add_child(n)
 	v.add_child(UI.label(Loc.t(str(w["name_key"])), 30, UI.C_TEXT, HORIZONTAL_ALIGNMENT_CENTER))
 	var done := 0

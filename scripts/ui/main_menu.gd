@@ -11,7 +11,7 @@ func _ready() -> void:
 
 func _build() -> void:
 	var cols := HBoxContainer.new()
-	cols.set_anchors_preset(Control.PRESET_FULL_RECT)
+	cols.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	cols.add_theme_constant_override("separation", 40)
 	body.add_child(cols)
 
